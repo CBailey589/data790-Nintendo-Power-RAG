@@ -42,7 +42,7 @@ properties:
       - volumeName: mlflow-volume
         mountPath: /mnt/mlflow
     scale:
-      minReplicas: 1
+      minReplicas: 0
       maxReplicas: 1
     volumes:
     - name: mlflow-volume
