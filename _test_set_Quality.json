@@ -1,0 +1,72 @@
+[
+  {
+    "id": "domain_001",
+    "question": "How do I perform Scorpion's Toasty fatality in the original arcade Mortal Kombat?",
+    "expected_answer": "In the original arcade Mortal Kombat, Scorpion performs his Toasty fatality by holding Block, pressing up twice, and releasing block from approximately jumping distance. The move causes Scorpion to remove his mask and breath fire.",
+    "category": "game_version_challenge",
+    "difficulty": "hard"
+  },
+  {
+    "id": "domain_002",
+    "question": "How do I perform Scorpion's Toasty fatality in the arcade version of Mortal Kombat II?",
+    "expected_answer": "In the arcade version of Mortal Kombat II, Scorpion performs his Toasty by pressing up, up, high punch, while holding block to prevent jumping.",
+    "category": "game_version_challenge",
+    "difficulty": "hard"
+  },
+  {
+    "id": "domain_003",
+    "question": "What game was released in Japan that became Super Mario Bros 2 in the United States?",
+    "expected_answer": "The game Yume Kojo: Doki Doki Panic was reskinned and released as Super Mario Bros 2 outside of Japan in 1988.",
+    "category": "regional_differences_challenge",
+    "difficulty": "hard"
+  },
+  {
+    "id": "domain_004",
+    "question": "What happened to the game that was released as Super Mario Bros 2 in Japan in 1986?",
+    "expected_answer": "The Japanese Super Mario Bros 2, released in 1986, was a sequel to the original Super Mario Bros. It was later released internationally as Super Mario Bros: The Lost Levels.",
+    "category": "regional_differences_challenge",
+    "difficulty": "hard"
+  },
+  {
+    "id": "domain_005",
+    "question": "Which starter Pokemon can the player select from in Pokemon Red and Pokemon Blue?",
+    "expected_answer": "In Pokemon Red and Blue, Professor Oak allows the player to choose from one of three starter Pokemon: Bulbasaur, Charmander, and Squirtle.",
+    "category": "basic_game_facts",
+    "difficulty": "easy"
+  },
+  {
+    "id": "domain_006",
+    "question": "Which starter Pokemon can the player select from in Pokemon Yellow?",
+    "expected_answer": "In Pokemon Yellow Special Pikachu Addition, the starter Pokemon is Pikachu. There are no other options to select from.",
+    "category": "basic_game_facts",
+    "difficulty": "easy"
+  },
+  {
+    "id": "domain_007",
+    "question": "How can a player access the Second Quest immediately in the original NES release of Legend of Zelda?",
+    "expected_answer": "The user can access the Second Quest immediately by entering ZELDA as their save filename.",
+    "category": "game_secrets",
+    "difficulty": "medium"
+  },
+  {
+    "id": "domain_008",
+    "question": "What additional dungeon was introduced in The Legend of Zelda: Link's Awakening DX that was not present in the original Game Boy release?",
+    "expected_answer": "The Legend of Zelda: Links Awakening DX for the Game Boy Color introduced the Color Dungeon. This dungeon is not present in the original Game Boy release.",
+    "category": "game_version_challenge",
+    "difficulty": "hard"
+  },
+  {
+    "id": "domain_009",
+    "question": "What is the Poison Mushroom in Super Mario Bros: The Lost Levels, and was it present in the original Super Mario Bros?",
+    "expected_answer": "The Poison Mushroom is a harmful item introduced in Super Mario Bros: The Lost Levels. It was not present in the original Super Mario Bros.",
+    "category": "game_version_challenge",
+    "difficulty": "medium"
+  },
+  {
+    "id": "domain_010",
+    "question": "Can the player control multiple characters in Castlevania III: Dracula's Curse for the NES?",
+    "expected_answer": "In Castlevania III: Dracula's Curse for the NES, the player primarily controls Trevor Belmont, but he can recruit one of three additional players: Grant Danasty, Sypha Belnades, or Alucard.",
+    "category": "game_version_challenge",
+    "difficulty": "medium"
+  }
+]
