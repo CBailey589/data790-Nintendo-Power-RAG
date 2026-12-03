@@ -31,19 +31,16 @@ jobs:
           tenant-id: ${{ secrets.NINTENDORAGCONNORB_AZURE_TENANT_ID }}
           subscription-id: ${{ secrets.NINTENDORAGCONNORB_AZURE_SUBSCRIPTION_ID }}
 
-      - name: Build and push container image to registry
+      - name: Build and deploy container image
         uses: azure/container-apps-deploy-action@v2
         with:
-          appSourcePath: ${{ github.workspace }}/Dockerfile.cicd
-          _dockerfilePathKey_: _dockerfilePath_
-          _targetLabelKey_: _targetLabel_
+          appSourcePath: ${{ github.workspace }}
+          dockerfilePath: Dockerfile.cicd
           registryUrl: acrdata790fall26.azurecr.io
           registryUsername: ${{ secrets.NINTENDORAGCONNORB_REGISTRY_USERNAME }}
           registryPassword: ${{ secrets.NINTENDORAGCONNORB_REGISTRY_PASSWORD }}
           containerAppName: nintendo-rag-connorb
           resourceGroup: rg-primary-unc-sdss-pilot-data-790-fall-26
           imageToBuild: acrdata790fall26.azurecr.io/nintendo-rag-connorb:${{ github.sha }}
-          _buildArgumentsKey_: |
-            _buildArgumentsValues_
 
 
