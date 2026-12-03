@@ -1,0 +1,8 @@
+# Start with an image that alrady has ChromaDB inside
+FROM acrdata790fall26.azurecr.io/nintendo-rag-connorb:v7
+
+WORKDIR /app
+
+COPY main.py ./main.py
+COPY src/ ./src/
+COPY static/ ./static/
