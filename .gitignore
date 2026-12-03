@@ -226,3 +226,6 @@ documents/*
 processed_documents/*
 .vscode
 mlruns/
+/mlflow_performance_traces.csv
+/chroma_db_nintendo_power_backup/
+/chroma_db_nintendo_power_production/
