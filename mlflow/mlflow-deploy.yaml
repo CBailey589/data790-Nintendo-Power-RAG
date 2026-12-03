@@ -1,0 +1,50 @@
+# MLflow v2: local SQLite with backups on Azure Files
+name: mlflow-connorb
+location: eastus
+identity:
+  type: SystemAssigned
+tags:
+  course: data790
+  onyen: coba
+  owner: connorb
+properties:
+  environmentId: /subscriptions/9ccc3f38-9bcc-4698-8396-905baf877b5f/resourceGroups/rg-primary-unc-sdss-pilot-data-790-fall-26/providers/Microsoft.App/managedEnvironments/cae-data790-fall26
+  configuration:
+    activeRevisionsMode: Single
+    registries:
+    - server: acrdata790fall26.azurecr.io
+      identity: system
+    ingress:
+      external: true
+      targetPort: 5000
+      transport: auto
+      allowInsecure: false
+      ipSecurityRestrictions:
+      - name: AllowMyComputer
+        action: Allow
+        ipAddressRange: 70.116.19.136/32
+      traffic:
+      - latestRevision: true
+        weight: 100
+  template:
+    containers:
+    - name: mlflow-connorb
+      image: acrdata790fall26.azurecr.io/mlflow-connorb:v2
+      env:
+      - name: MLFLOW_SERVER_ALLOWED_HOSTS
+        value: mlflow-connorb.internal.gentledesert-a6ca04dc.eastus.azurecontainerapps.io,mlflow-connorb.gentledesert-a6ca04dc.eastus.azurecontainerapps.io
+      - name: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS
+        value: https://mlflow-connorb.gentledesert-a6ca04dc.eastus.azurecontainerapps.io
+      resources:
+        cpu: 1.0
+        memory: 2Gi
+      volumeMounts:
+      - volumeName: mlflow-volume
+        mountPath: /mnt/mlflow
+    scale:
+      minReplicas: 1
+      maxReplicas: 1
+    volumes:
+    - name: mlflow-volume
+      storageType: AzureFile
+      storageName: mlflow-storage

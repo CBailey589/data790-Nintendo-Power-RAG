@@ -3,7 +3,6 @@ import time
 from dataclasses import dataclass, field
 from typing import Any
 
-import mlflow
 import tiktoken
 from langchain_community.callbacks.manager import get_openai_callback
 from langchain_core.documents import Document
@@ -12,6 +11,7 @@ from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from pydantic import BaseModel, Field
 
 import chromadb
+import mlflow
 
 from .llm_prompt_validator import LLMPromptValidator
 

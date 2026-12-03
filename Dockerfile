@@ -14,7 +14,7 @@ COPY main.py ./
 COPY static/ ./static/
 
 # Copy corpus
-COPY chroma_db_nintendo_power/ ./chroma_db_nintendo_power/
+COPY chroma_db_nintendo_power_production/ ./chroma_db_nintendo_power/
 
 # FastAPI listens on port 8000
 EXPOSE 8000

@@ -1,21 +1,25 @@
+# Original and backup ChromaDB databases
+chroma_db_nintendo_power/
+chroma_db_nintendo_power_backup/
 
-.git
-.gitignore
-.env
-.env.*
-!.env.example
-
-.venv
-venv
-__pycache__
+# Local Python environments
+.venv/
+venv/
+__pycache__/
 *.pyc
 
-.ipynb_checkpoints
+# Git and local configuration
+.git/
+.env
+.env.*
+
+# Notebooks and evaluation outputs
 *.ipynb
+evaluation_results/
+golden_sets/
 
-*.csv
-*.json
+# Temporary build directories
+nintendo-rag-v7-build/
 
-.ruff_cache
-.pytest_cache
-tests/
+# Alternative Dockerfiles
+Dockerfile.v7
